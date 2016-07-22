@@ -9,30 +9,39 @@ After Ubuntu is installed you will need to install the following:
 Install the Apache2 web server: 
 
 _sudo apt-get install apache2_
+
 Install PHP:
  
 _sudo apt-get install php_
+
 Install the paramiko library for Python. We will use this to ssh to the network equipment and send commands:
 
 _sudo apt-get install python-pip python-dev build-essential _
 _sudo pip install --upgrade pip _
 _sudo pip install --upgrade virtualenv _
-sudo apt-get install python-dev
-sudo apt-get install libffi-dev
-sudo pip install -U cffi
-sudo apt-get install libssl-dev
-sudo apt-get install openssl
-pip install cryptography
-pip install paramiko
+_sudo apt-get install python-dev_
+_sudo apt-get install libffi-dev_
+_sudo pip install -U cffi_
+_sudo apt-get install libssl-dev_
+_sudo apt-get install openssl_
+_pip install cryptography_
+_pip install paramiko_
 
 Then we go to where the default apache webpage is saved
 
-cd /var/www/html
+_cd /var/www/html_
 
 We create a test folder:
 
-sudo mkdir test
-cd test
+_sudo mkdir test_
+
+_cd test_
+
+We create the Python script file in which you will put the contents of script.py. In this script you just need to replace the IP, user, password and the command ran parameters.
+
+_sudo nano python.py_
+
+We create the PHP file that will refference the python script file:
 
 
 
